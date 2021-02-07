@@ -2,6 +2,8 @@ Hugrade allows to create bidirected graph with negative weights. These features 
 
 For this reason, the **Path solver** window offers some options to choose the right strategy with which run a proper solver.
 
+![](https://github.com/ianovir/hugrade/blob/main/wiki/pics/path_solver.jpg)
+
 Keep in mind that most of the path solvers ignore edges having source and destination to the same node.
 
 ## The bidirected edges problem
